@@ -1,0 +1,10 @@
+{
+  "name": "shopsespress - Compras y Rastreo en Línea",
+  "description": "Plataforma de comercio electrónico shopsespress con panel de administración para gestionar inventario, ventas, sucursales, categorías, escáner QR de clientes y configuración de banners de promoción.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
